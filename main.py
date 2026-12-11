@@ -290,4 +290,4 @@ if __name__ == '__main__':
 	# Configure logging
 	logging.basicConfig(format = '%(asctime)s - %(levelname)s - %(message)s', level = logging.INFO)
 
-	uvicorn.run(app, host='0.0.0.0', port=8000)
+	uvicorn.run(app, host='0.0.0.0', port=8000, access_log=False)
